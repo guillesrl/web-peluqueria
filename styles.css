@@ -665,6 +665,8 @@ html, body {
   color: #8E8A7E;
 }
 
+.footer-portfolio { color: #E5C158; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+
 .footer-top .nav-link {
   color: #E5C158;
 }
